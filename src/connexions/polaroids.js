@@ -1,17 +1,15 @@
-// CONNEXIONS: aquí es demanen les polaroids amb fetch().
-// 1r intent: Firebase (API REST de Firestore)
-// 2n intent (si falla el primer): JSON propi a public/data/
-
-const BASE = import.meta.env.BASE_URL
 const PROJECT_ID = 'doble-cara'
 
 // URL de l'API de Firestore: retorna els documents de la col·lecció "polaroids"
 const URL_FIRESTORE =
   `https://firestore.googleapis.com/v1/projects/${PROJECT_ID}/databases/(default)/documents/polaroids?pageSize=50`
 
-// Converteix "/img/foto.jpg" en una ruta que funciona a Firebase Hosting i a GitHub Pages
-export const ruta = (p) =>
-  /^https?:/.test(p) ? p : BASE + p.replace(/^\//, '')
+// Converteix "/img/foto.jpg" en una URL completa que funciona a Firebase Hosting, a GitHub Pages i en local. Es calcula a partir de la pàgina actual, per això també funciona dins de variables CSS (que si no, es resolen respecte al fitxer CSS).
+export const ruta = (p) => {
+  const net = String(p).trim()
+  if (/^https?:/.test(net)) return net
+  return new URL(net.replace(/^\//, ''), document.baseURI).href
+}
 
 // Firestore REST envia cada valor "embolicat", per exemple { stringValue: "Hola" }.
 // Aquesta funció el "desembolica" i retorna només "Hola".
