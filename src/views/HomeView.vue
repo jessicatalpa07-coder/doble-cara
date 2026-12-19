@@ -246,10 +246,14 @@ onMounted(async () => {
     bottom: 25%;
   }
 
+  /* La persona s'ancora a la vora inferior de la zona de colors.
+     Així el tall pla de la jaqueta es fon amb la franja negra de baix */
   .persona {
-    height: 65%;
-    max-width: 85vw;
-    top: 8%;
+    top: auto;
+    bottom: 25%;
+    height: 72%;
+    max-width: 95%;
+    object-position: center bottom;
   }
 
   .clica {
@@ -265,7 +269,8 @@ onMounted(async () => {
   }
 
   .vs {
-    top: 60%;
+    top: auto;
+    bottom: 27%;
     font-size: 1.3rem;
   }
 }

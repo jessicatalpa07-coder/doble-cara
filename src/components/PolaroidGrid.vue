@@ -35,13 +35,13 @@ const items = computed(() =>
 </script>
 
 <template>
-  <!-- Graella de Bootstrap: container > row > col -->
+  <!-- Graella de Bootstrap: container > row > col (2 per fila a mòbil, 3 a pantalla gran) -->
   <div class="container contenidor" :class="{ 'contenidor--caos': caos }">
-    <div class="row justify-content-center" :class="caos ? 'g-1' : 'g-4'">
+    <div class="row justify-content-center" :class="caos ? 'g-1' : 'g-3 g-md-4'">
       <div
         v-for="item in items"
         :key="item.id"
-        class="col-10 col-sm-8 col-md-4"
+        class="col-6 col-md-4"
       >
         <Polaroid
           :imagen="item.imagen"
@@ -61,16 +61,28 @@ const items = computed(() =>
 </template>
 
 <style scoped>
-/* Més espai a dalt perquè les fotos no tapin el títol ni les instruccions */
 .contenidor {
+  --k: 1; /* intensitat del desordre */
   max-width: 900px;
   padding-top: 3rem;
   padding-bottom: 9rem;
 }
 
-/* Al món vermell les fotos es desplacen cap amunt, així que cal més marge */
 .contenidor--caos {
   max-width: 960px;
   padding-top: 7rem;
+}
+
+/* A mòbil: menys marge i desordre més suau perquè les fotos no surtin de la pantalla */
+@media (max-width: 640px) {
+  .contenidor {
+    --k: 0.3;
+    padding-top: 2rem;
+    padding-bottom: 7rem;
+  }
+
+  .contenidor--caos {
+    padding-top: 3.5rem;
+  }
 }
 </style>

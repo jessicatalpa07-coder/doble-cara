@@ -70,7 +70,7 @@ const alternar = () => {
   position: relative;
   aspect-ratio: 5 / 6;
   perspective: 1000px;
-  transform: translate(var(--dx), var(--dy)) rotate(var(--tilt)) scale(var(--escala));
+ transform: translate(calc(var(--dx) * var(--k, 1)), calc(var(--dy) * var(--k, 1))) rotate(var(--tilt)) scale(var(--escala));
   cursor: pointer;
   outline: none;
 }
@@ -164,7 +164,7 @@ const alternar = () => {
   margin: 0;
   font-family: var(--font-text);
   font-weight: 400;
-  font-size: clamp(1.05rem, 2vw, 1.55rem);
+   font-size: clamp(0.8rem, 2vw, 1.55rem);
   line-height: 1.3;
 }
 

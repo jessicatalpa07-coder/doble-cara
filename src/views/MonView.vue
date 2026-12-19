@@ -170,11 +170,11 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <main
+   <main
     ref="zona"
     class="mon"
     :class="`mon--${variant}`"
-    :style="{ backgroundImage: `url(${mon.fons})` }"
+    :style="{ '--fons': `url(${mon.fons})` }"
   >
     <RouterLink to="/" class="inici" aria-label="Tornar a l'inici">
       <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -274,13 +274,19 @@ onBeforeUnmount(() => {
 <style scoped>
 .mon {
   position: relative;
+  isolation: isolate;
   min-height: 100vh;
   padding-top: 4.5rem;
   overflow-x: clip;
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
   background-color: #222;
+}
+
+.mon::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--fons) center / cover no-repeat;
 }
 
 .mon--blanca {
@@ -468,9 +474,9 @@ onBeforeUnmount(() => {
 
 @media (max-width: 640px) {
   .zona-cistella {
-    right: 0.5rem;
-    bottom: -2.2rem;
-    width: 170px;
+    right: 0.3rem;
+    bottom: -1.8rem;
+    width: 140px;
   }
 
   .instruccio {
