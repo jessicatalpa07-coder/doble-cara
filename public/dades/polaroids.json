@@ -1,0 +1,146 @@
+[
+  {
+    "id": "santorini",
+    "orden": 1,
+    "blanca": {
+      "imagen": "/img/santorini1.jpg",
+      "frase": "És una ciutat preciosa, m'he fet la foto perfecta sense cap problema.",
+      "fecha": "26/09/2023",
+      "descripcion": "Dona amb vestit blanc davant les cases blanques de Santorini"
+    },
+    "negra": {
+      "imagen": "/img/santorini2.jpg",
+      "frase": "Per aconseguir aquesta foto he hagut d'esperar entre centenars de turistes.",
+      "fecha": "26/09/2023",
+      "descripcion": "Multitud de turistes omplint els carrers de Santorini"
+    }
+  },
+  {
+    "id": "paris",
+    "orden": 2,
+    "blanca": {
+      "imagen": "/img/paris1.jpg",
+      "frase": "París és increïble, tot és tan bonic com m'imaginava.",
+      "fecha": "12/10/2026",
+      "descripcion": "Vista aèria del Louvre a la posta de sol"
+    },
+    "negra": {
+      "imagen": "/img/paris2.jpg",
+      "frase": "Darrere d'aquesta ciutat tan bonica hi ha protestes i molta violència.",
+      "fecha": "12/10/2026",
+      "descripcion": "Manifestació multitudinària en un carrer de París"
+    }
+  },
+  {
+    "id": "platja",
+    "orden": 3,
+    "blanca": {
+      "imagen": "/img/playa1.jpg",
+      "frase": "Quina aigua més cristal·lina! Aquesta platja és un paradís.",
+      "fecha": "18/07/2018",
+      "descripcion": "Platja tropical de sorra blanca amb palmeres i aigua turquesa"
+    },
+    "negra": {
+      "imagen": "/img/playa2.jpg",
+      "frase": "L'aigua ja no és tan cristal·lina, està plena de plàstics i deixalles.",
+      "fecha": "18/07/2018",
+      "descripcion": "Costa coberta de brossa i residus plàstics"
+    }
+  },
+  {
+    "id": "antartida",
+    "orden": 4,
+    "blanca": {
+      "imagen": "/img/antartida1.jpg",
+      "frase": "Tot està cobert de neu, sembla un món de gel perfecte.",
+      "fecha": "05/01/2021",
+      "descripcion": "Muntanyes nevades reflectides a l'aigua de l'Antàrtida"
+    },
+    "negra": {
+      "imagen": "/img/antartida2.jpg",
+      "frase": "El gel s'està desfent i molts animals estan perdent el seu hàbitat.",
+      "fecha": "05/01/2021",
+      "descripcion": "Os polar sobre un bloc de gel flotant al mar"
+    }
+  },
+  {
+    "id": "cosmetica",
+    "orden": 5,
+    "blanca": {
+      "imagen": "/img/cosmetic1.jpg",
+      "frase": "M'encanta aquest maquillatge, em veig perfecta!",
+      "fecha": "14/03/2024",
+      "descripcion": "Productes cosmètics ordenats al costat de flors"
+    },
+    "negra": {
+      "imagen": "/img/cosmetic2.jpg",
+      "frase": "Per aconseguir aquests productes, milers d'animals pateixen proves cruels.",
+      "fecha": "14/03/2024",
+      "descripcion": "Ratolí blanc de laboratori sobre una mà amb guant blau"
+    }
+  },
+  {
+    "id": "animals",
+    "orden": 6,
+    "blanca": {
+      "imagen": "/img/animals1.jpg",
+      "frase": "Que feliços que estan aquests animals vivint al camp!",
+      "fecha": "09/05/2016",
+      "descripcion": "Grup de gossos en un prat de muntanya"
+    },
+    "negra": {
+      "imagen": "/img/animals2.jpg",
+      "frase": "No tots tenen aquesta sort, molts animals viuen abandonats.",
+      "fecha": "09/05/2016",
+      "descripcion": "Gossos engabiats en una gossera"
+    }
+  },
+  {
+    "id": "pobresa",
+    "orden": 7,
+    "blanca": {
+      "imagen": "/img/pobresa1.jpg",
+      "frase": "Quin barri més bonic! Totes les cases semblen de conte.",
+      "fecha": "21/06/2019",
+      "descripcion": "Carrer estret amb cases de colors vius"
+    },
+    "negra": {
+      "imagen": "/img/pobresa2.jpg",
+      "frase": "Darrere d'aquestes cases tan boniques s'amaguen la pobresa i les desigualtats.",
+      "fecha": "21/06/2019",
+      "descripcion": "Barri de barraques molt poblat vist des de dalt"
+    }
+  },
+  {
+    "id": "ucraina",
+    "orden": 8,
+    "blanca": {
+      "imagen": "/img/ucrania1.jpg",
+      "frase": "Quin país més bonic, sembla que aquí tot està tranquil.",
+      "fecha": "23/02/2025",
+      "descripcion": "Ciutat ucraïnesa a la posta de sol amb la bandera onejant"
+    },
+    "negra": {
+      "imagen": "/img/ucrania2.jpg",
+      "frase": "Mentre alguns veuen paisatges bonics, altres viuen les conseqüències de la guerra.",
+      "fecha": "15/03/2025",
+      "descripcion": "Edifici d'habitatges destruït pels bombardejos"
+    }
+  },
+  {
+    "id": "fastfashion",
+    "orden": 9,
+    "blanca": {
+      "imagen": "/img/fastfashion1.jpg",
+      "frase": "He trobat roba preciosa i a uns preus increïbles!",
+      "fecha": "5/02/2022",
+      "descripcion": "Dona triant roba entre prestatgeries de texans ordenats en una botiga"
+    },
+    "negra": {
+      "imagen": "/img/fastfashion2.jpeg",
+      "frase": "Aquests preus tan baixos s'aconsegueixen explotant treballadors amb sous miserables.",
+      "fecha": "5/02/2022",
+      "descripcion": "Fila de treballadores cosint en una fàbrica tèxtil"
+    }
+  }
+]
