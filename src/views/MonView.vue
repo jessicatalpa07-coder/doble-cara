@@ -1,4 +1,3 @@
-
 <script setup>
 import { computed, ref, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { gsap } from 'gsap'
@@ -170,12 +169,14 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-   <main
-    ref="zona"
-    class="mon"
-    :class="`mon--${variant}`"
-    :style="{ '--fons': `url(${mon.fons})` }"
-  >
+  <main ref="zona" class="mon" :class="`mon--${variant}`">
+    <!-- Fons de la paret: element fix propi (funciona a GitHub Pages, Firebase i iOS) -->
+    <div
+      class="fons"
+      aria-hidden="true"
+      :style="{ backgroundImage: `url(${mon.fons})` }"
+    ></div>
+
     <RouterLink to="/" class="inici" aria-label="Tornar a l'inici">
       <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3L12 3Z" />
@@ -281,12 +282,14 @@ onBeforeUnmount(() => {
   background-color: #222;
 }
 
-.mon::before {
-  content: '';
+/* Fons fix: funciona també a iOS, on background-attachment: fixed falla */
+.fons {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: var(--fons) center / cover no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .mon--blanca {
@@ -343,7 +346,7 @@ onBeforeUnmount(() => {
   -webkit-text-stroke: 1.5px #340000;
 }
 
-/* Text d'instruccions: píndola de color segons el món (mida reduïda) */
+/* Text d'instruccions: píndola de color segons el món */
 .instruccio {
   position: relative;
   z-index: 20;
@@ -370,9 +373,6 @@ onBeforeUnmount(() => {
   color: #f2ece4;
   border: 2px solid #B6363F;
   letter-spacing: 0.02em;
-  font-size: 0.7rem;
-  white-space: nowrap;
-  max-width: 95%;
 }
 
 .boto-netejar {

@@ -4,7 +4,8 @@ const PROJECT_ID = 'doble-cara'
 const URL_FIRESTORE =
   `https://firestore.googleapis.com/v1/projects/${PROJECT_ID}/databases/(default)/documents/polaroids?pageSize=50`
 
-// Converteix "/img/foto.jpg" en una URL completa que funciona a Firebase Hosting, a GitHub Pages i en local. Es calcula a partir de la pàgina actual, per això també funciona dins de variables CSS (que si no, es resolen respecte al fitxer CSS).
+// Converteix "/img/foto.jpg" en una URL completa que funciona a Firebase Hosting,
+// a GitHub Pages i en local. Es calcula a partir de la pàgina actual.
 export const ruta = (p) => {
   const net = String(p).trim()
   if (/^https?:/.test(net)) return net

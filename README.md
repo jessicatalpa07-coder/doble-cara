@@ -1,38 +1,67 @@
-# doble-cara
+# Doble cara
 
-This template should help get you started developing with Vue 3 in Vite.
+Obra de net.art feta amb Vue 3 + Vite per a l'assignatura de Disseny Web (Grau en Disseny Digital i Tecnologies Creatives, UdL).
 
-## Recommended IDE Setup
+## Idea artística
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+L'usuari tria una pastilla blava o una de vermella. El món blau mostra la cara "perfecta" de les fotografies de viatges i consum. El món vermell mostra la realitat que hi ha al darrere (turisme massiu, contaminació, explotació, guerra...). Cada polaroid es pot girar per llegir-ne el relat, i es poden enganxar pegatines a la paret.
 
-## Recommended Browser Setup
+## Autors i rols
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **[Jessica Talpa Man]**: [rol: programació d'animacions i interaccions, guardar dades i publicació a Github i Firebase]
+- **[Daiany Torralba Sánchez]**: [rol: crear i organitzar polaroids i documentació]
 
-## Customize configuration
+## Enllaços
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- GitHub Pages: https://jessicatalpa07-coder.github.io/doble-cara/
+- Firebase Hosting: https://doble-cara.web.app
 
-## Project Setup
+## Tecnologies
 
-```sh
+- Vue 3 + Vite + Vue Router (mode hash)
+- Bootstrap 5 (graella, utilitats flex, botons, spinner, alert i badge)
+- GSAP (animació d'entrada de les polaroids)
+- Dades: API REST de Firebase Firestore amb `fetch`, i JSON propi de reserva
+
+## Estructura del projecte
+
+```
+src/
+  components/   Polaroid, PolaroidGrid, BotoPausa
+  connexions/   fetch a Firebase i al JSON
+  data/         configuració dels dos mons
+  router/       rutes de l'aplicació
+  utils/        eina per treure el fons blanc de la imatge
+  views/        HomeView, MonView
+public/
+  dades/        polaroids.json (reserva)
+  fonts/        tipografies
+  img/          imatges
+```
+
+## Dades
+
+Les polaroids es carreguen amb `fetch` des de l'API REST de Firestore. Si la petició falla, es carreguen des de `public/dades/polaroids.json`. 
+
+## Accessibilitat i usabilitat
+
+- Textos alternatius a les imatges.
+- Navegació per teclat (Tab, Enter, Espai), també per a les pegatines.
+- Botó per pausar totes les animacions i suport a `prefers-reduced-motion`.
+- Contrast als textos i indicador visible de focus.
+- Disseny adaptat a mòbil i ordinador.
+- Missatges de càrrega i d'error.
+
+## Executar en local
+
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
 npm run build
 ```
+
+## Crèdits
+
+- Imatges: [Unsplash / Pexels / Pinterest]
+- Tipografies: [High Spirited i Graffiti Youth agafades de DaFont.]
+- Inspiració: la pastilla blava i vermella de la pel·lícula Matrix.
